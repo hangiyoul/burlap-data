@@ -203,6 +203,7 @@
         3606.44,
         3606.44,
         3606.44,
+        3606.44,
         3606.44
       ],
       "dates": [
@@ -404,7 +405,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "Specialty Auction": {
@@ -3647,9 +3649,9 @@
       ]
     },
     "Arabica · Daily": {
-      "value": "316.81",
+      "value": "317.39",
       "unit": "¢/lb",
-      "changePct": 0.0,
+      "changePct": 0.18,
       "history": [
         284.98,
         284.98,
@@ -3837,7 +3839,8 @@
         319.54,
         319.54,
         316.81,
-        316.81
+        316.81,
+        317.39
       ],
       "dates": [
         "2026-06-06",
@@ -4026,13 +4029,14 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     },
     "Robusta · Daily": {
-      "value": "137.63",
+      "value": "135.35",
       "unit": "¢/lb",
-      "changePct": 0.0,
+      "changePct": -1.66,
       "history": [
         159.94,
         159.94,
@@ -4220,7 +4224,8 @@
         143.13,
         143.13,
         137.63,
-        137.63
+        137.63,
+        135.35
       ],
       "dates": [
         "2026-06-06",
@@ -4409,11 +4414,12 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-10"
       ]
     }
   },
-  "generated_at": "2026-12-09T08:10:33.819813+00:00",
+  "generated_at": "2026-12-10T02:09:02.692756+00:00",
   "coe_auctions": [
     {
       "country": "brazil",
@@ -18984,7 +18990,7 @@
           "bid": 206.0,
           "weightLb": 33.07,
           "total": 6812.42,
-          "company": "Vela Ethan International.Co.,Ltd",
+          "company": "Cultivar Coffee Roasting Co., Noumenon Coffee, Love Letters, Vela Ethan",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
@@ -19036,7 +19042,7 @@
           "bid": 101.9,
           "weightLb": 330.69,
           "total": 33697.31,
-          "company": "COFFEE COUNTY",
+          "company": "COFFEE COUNTY, Ecofarm Coffee, AllYouWant",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Huanuco",
@@ -19049,7 +19055,7 @@
           "bid": 73.5,
           "weightLb": 330.69,
           "total": 24305.72,
-          "company": "Savaya Coffee LLC",
+          "company": "SAVAYA COFFEE MARKET, Loca泺地生咖, 有容乃大Small Arms Big Heart, RightPaw, KOMENCU COFFEE（启程）",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
@@ -19101,7 +19107,7 @@
           "bid": 56.0,
           "weightLb": 595.25,
           "total": 33334.0,
-          "company": "Vela Ethan International.Co.,Ltd, La Boheme Cafe",
+          "company": "Coffeebuff, La Boheme Cafe, Instinct Roastery, A Roastworks, Cultivar Coffee Roasting Co., Noumenon Coffee, Love Letters, Vela Ethan",
           "variety": "SL-09",
           "process": "Natural",
           "region": "Cusco",
@@ -19127,7 +19133,7 @@
           "bid": 50.1,
           "weightLb": 661.39,
           "total": 33135.64,
-          "company": "Vela Ethan International.Co.,Ltd, La Boheme Cafe",
+          "company": "Hana Roastery, Tatido Coffee Roasters, Cafe Kreyol, Eiland Coffee Roasters, Coffeebuff, La Boheme Cafe, Noumenon Coffee, Love Letters, Vela Ethan",
           "variety": "SL-09",
           "process": "Natural",
           "region": "Cusco",
@@ -19153,7 +19159,7 @@
           "bid": 45.2,
           "weightLb": 584.22,
           "total": 26406.74,
-          "company": "Ecofarm Coffee (China)",
+          "company": "Ecofarm Coffee for Terraform Coffee, RightPaw Coffee, PUMPLI COFFEE, 琮 CONG COFFEE ROASTERS, TWO HANDS FULL (Indonesia)",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
@@ -19218,7 +19224,7 @@
           "bid": 41.0,
           "weightLb": 595.25,
           "total": 24405.25,
-          "company": "George Howell Coffee Company &  Cometeer",
+          "company": "George Howell Coffee Company, Cometeer",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Junin",
@@ -19231,7 +19237,7 @@
           "bid": 40.0,
           "weightLb": 562.18,
           "total": 22487.2,
-          "company": "Nanjing Lunoir Coffee Co., Ltd",
+          "company": "Nanjing Lunoir Coffee Co., Ltd, 有容乃大Small Arms Big Heart, KW自在心, 亚达伯拉咖啡, STRATEGY COFFEE ROASTER, aftertaste, il getto coffee, 三木屿, Encore coffee, PUMPLI COFFEE, Gout&Co, soak coffee roaster, 苏州title Coffee标题咖啡, 成都多客Cozy coffee, Joe coffee case, 录coffeementary, 白夜光河咖啡工作室, Playbeans喜豆豆咖啡烘焙, llay sorrow解忧咖啡",
           "variety": "Geisha",
           "process": "Honey",
           "region": "Amazonas",
@@ -19244,7 +19250,7 @@
           "bid": 39.5,
           "weightLb": 628.32,
           "total": 24818.64,
-          "company": "Ecofarm Coffee (China)",
+          "company": "Ecofarm Coffee for Terraform Coffee, 有容乃大Small Arms Big Heart, 尽力而为咖啡ALL IN COFFEE, Little Whale Coffee Limited",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
@@ -19361,7 +19367,7 @@
           "bid": 30.7,
           "weightLb": 584.22,
           "total": 17935.55,
-          "company": "Ecofarm Coffee (China)",
+          "company": "Ecofarm Coffee",
           "variety": "SL-09",
           "process": "Washed",
           "region": "Cusco",
@@ -19400,7 +19406,7 @@
           "bid": 30.1,
           "weightLb": 782.64,
           "total": 23557.46,
-          "company": "Ecofarm Coffee (China)",
+          "company": "Ecofarm Coffee for nam·é coffee roaster（成都）, 陆光咖啡Luguangcafe, coffeebuff, Little Whale Coffee Limited",
           "variety": "Geisha",
           "process": "Natural",
           "region": "Cajamarca",
@@ -19413,7 +19419,7 @@
           "bid": 26.2,
           "weightLb": 1113.33,
           "total": 29169.25,
-          "company": "Nanjing Lunoir Coffee Co., Ltd",
+          "company": "Nanjing Lunoir Coffee Co., Ltd, 有容乃大Small Arms Big Heart, KW自在心, nam·é coffee roaster（成都）, 亚达伯拉咖啡, STRATEGY COFFEE ROASTER, Encore coffee, PUMPLI COFFEE, CRU.（郑州）, 秋浦咖啡, 缓奏咖啡店, 珈啡光景, 西安任意门咖啡, Michael Selection, 余温咖啡厅, anchory coffee手冲专门店",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
