@@ -207,6 +207,7 @@
         3606.44,
         3715.63,
         3715.63,
+        3715.63,
         3715.63
       ],
       "dates": [
@@ -412,7 +413,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-14"
       ]
     },
     "Specialty Auction": {
@@ -3850,6 +3852,7 @@
         321.61,
         322.11,
         322.11,
+        322.11,
         322.11
       ],
       "dates": [
@@ -4043,7 +4046,8 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-14"
       ]
     },
     "Robusta · Daily": {
@@ -4241,6 +4245,7 @@
         136.34,
         135.76,
         135.76,
+        135.76,
         135.76
       ],
       "dates": [
@@ -4434,11 +4439,12 @@
         "2026-12-10",
         "2026-12-11",
         "2026-12-12",
-        "2026-12-13"
+        "2026-12-13",
+        "2026-12-14"
       ]
     }
   },
-  "generated_at": "2026-12-13T11:30:32.228132+00:00",
+  "generated_at": "2026-12-14T03:19:24.037944+00:00",
   "coe_auctions": [
     {
       "country": "brazil",
@@ -20422,7 +20428,7 @@
           "bid": 73.5,
           "weightLb": 330.69,
           "total": 24305.72,
-          "company": "SAVAYA COFFEE MARKET, Loca泺地生咖, 有容乃大Small Arms Big Heart, RightPaw, KOMENCU COFFEE（启程）",
+          "company": "SAVAYA COFFEE MARKET, Loca泺地生咖, 有容乃大Small Arms Big Heart, RightPaw, KOMENCU COFFEE（启程）, elbgold Röstkaffee GmbH",
           "variety": "Geisha",
           "process": "Washed",
           "region": "Cajamarca",
